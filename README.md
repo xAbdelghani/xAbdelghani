@@ -16,7 +16,7 @@
 @Component
 public class Abdelghani implements BackendDeveloper {
 
-    private final String role     = "Développeur Java full stackJunior";
+    private final String role     = "Développeur Java full stack Junior";
     private final String based    = "Marrakech, MA";
     private final String[] stack  = { "Java", "Spring Boot", "React + TypeScript", "PostgreSQL" };
 
@@ -97,7 +97,6 @@ Web application automating employee and leave management with mission tracking.
 
 
 
----
 
 ## 📫 Get in touch
 
