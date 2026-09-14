@@ -1,13 +1,13 @@
 <h1 align="center">Abdelghani Aboumada</h1>
 <p align="center">
-  <b>Java / Spring Boot Developer</b> · Marrakech, Morocco 🇲🇦<br>
+  <b>Java full stack Developer</b> · Marrakech, Morocco 🇲🇦<br>
   I design the system before I write the code.
 </p>
 
 <p align="center">
   <a href="https://abdelghani.app">Portfolio</a> ·
   <a href="https://scrumpoker.abdelghani.app">Live Demo</a> ·
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/aboumada">LinkedIn</a>
 </p>
 
 ---
@@ -16,7 +16,7 @@
 @Component
 public class Abdelghani implements BackendDeveloper {
 
-    private final String role     = "Développeur Java Junior";
+    private final String role     = "Développeur Java full stackJunior";
     private final String based    = "Marrakech, MA";
     private final String[] stack  = { "Java", "Spring Boot", "React + TypeScript", "PostgreSQL" };
 
@@ -72,15 +72,15 @@ A real-time estimation tool for agile teams, built solo from requirements docume
 | Vote values withheld until reveal | Anti-anchoring — the mechanic only works if nobody sees the others' cards |
 | JWT for hosts, session tokens for voters | Guests join by link; only hosts need a real account |
 
-> Next up: Jira integration and an AI facilitator that detects estimation disagreement.
+> Next up: Jira integration.
 
 ---
 
 ## 💼 Experience
 
 **Software Engineering Intern — ORSYS Communication, Rabat** · Apr–Aug 2025
-Platform for digitalizing motor insurance certificates: M2M JSON API, automated conformity and solvency checks, PDF + QR generation, three billing models, admin back-office and client portal.
-`Java` `Vert.x` `iText` `React` `PostgreSQL` `Keycloak` · Scrum, 8 sprints
+Platform for digitalizing motor insurance certificates: JSON API, automated conformity and solvency checks, PDF + QR generation, three billing models, admin back-office and client portal.
+`Java` `Springboot` `iText` `React` `PostgreSQL` `Keycloak` · Scrum, 8 sprints
 
 **Software Development Intern — DIGIUP, Rabat** · Jul–Sep 2024
 Web application automating employee and leave management with mission tracking.
@@ -95,12 +95,7 @@ Web application automating employee and leave management with mission tracking.
 
 ---
 
-## 📊 GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&theme=github_dark&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&theme=github_dark&langs_count=6" />
-</p>
 
 ---
 
@@ -109,7 +104,7 @@ Web application automating employee and leave management with mission tracking.
 Currently open to **Java / full-stack developer** roles in Morocco.
 
 <p>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:aboumada.abdelghani@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/aboumada"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://abdelghani.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=aboutdotme&logoColor=white" /></a>
 </p>
